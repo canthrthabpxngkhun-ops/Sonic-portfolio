@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            color: #38bdf8;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #cbd5e1;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            border-left: 5px solid #38bdf8;
+            padding-left: 10px;
+            margin-bottom: 20px;
+        }
+
+        img {
+            display: flex;
+            justify-content: flex-start;
+            width: 200px;
+            margin: 20px auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e293b;
+            color: #94a3b8;
+        }
+
+        a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .Fornt-end {
+            font-size: 20px;
+            padding: 20px;
+            margin: 20px auto;
+            margin-left: 10%;
+            margin-top: 15%;
+            max-width: 800px;
+
+        }
+
+        section {
+            margin-top: 10%;
+        }
+
+        /* Skills Section */
+        #skills {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* จัดหมวดแต่ละ Skill ให้อยู่เป็นการ์ด */
+        #skills h2 {
+            margin-top: 40px;
+            color: #38bdf8;
+            font-size: 22px;
+        }
+
+        /* กล่องรายการ */
+        #skills ul {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            list-style: none;
+            margin-top: 15px;
+            transition: 0.3s ease;
+        }
+
+        #skills ul li {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .Project {
+            display: flex;
+            justify-content: center;
+            /* จัดกลางแนวนอน */
+        }
+
+        #projects {
+            max-width: 1000px;
+            margin: 0 auto;
+            /* อยู่กลาง */
+            padding: 60px 20px;
+        }
+
+        .img-project {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .img-project img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .img-project img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .About_Me,
+        .Skills,
+        .Project,
+        .Contact {
+            padding: 20px;
+            margin: 20px auto;
+            margin-top: 20%;
+            margin-left: -30%;
+            font-size: 20px;
+        }
+
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            justify-content: end;
+            background-color: #1e293b;
+            padding: 10px 0;
+            margin-bottom: 20px;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 60px;
+            padding: 0;
+            margin: 0;
+            margin-top: 20px;
+            margin-right: 50px;
+        }
+
+        .navbar h1 {
+            display: flex;
+            justify-content: flex-start;
+            color: #38bdf8;
+        }
+
+        .navbar ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+
+        .navbar ul li a:hover {
+            color: #38bdf8;
+        }
+
+        #logo {
+            font-size: 30px;
+            font-weight: bold;
+            margin-right: 1000px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="container">
+
+        <div class="navbar">
+            <nav>
+                <ul>
+                    <li><a href="#" id="logo">Sonic</a></li>
+                    <li><a href="#Home"> Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+
+        <div class="Fornt-end">
+            <h2>Front-End Developer</h2>
+            <p>
+                ผมเป็นนักพัฒนาเว็บที่สนใจด้าน Back-End Development และการสร้างระบบด้วย Node.js และ Express
+                มีประสบการณ์ในการพัฒนาเว็บไซต์แบบ Dynamic
+                ที่สามารถจัดการข้อมูลและตอบสนองต่อผู้ใช้งานได้อย่างมีประสิทธิภาพ
+                รวมถึงการพัฒนา Discord Bot สำหรับจัดการคำสั่ง ระบบอัตโนมัติ และการเชื่อมต่อกับ API ต่าง ๆ
+            </p>
+            <br>
+            <p>
+                ผมมีความเข้าใจในหลักการทำงานของฝั่งเซิร์ฟเวอร์ การจัดการฐานข้อมูล
+                และการออกแบบโครงสร้างระบบให้มีความยืดหยุ่น สามารถขยายต่อได้ในอนาคต
+                ปัจจุบันผมมุ่งมั่นพัฒนาทักษะเพื่อก้าวสู่ระดับ Full Stack Developer
+                โดยเน้นการผสานการทำงานระหว่าง Front-End และ Back-End
+                เพื่อสร้างระบบที่สมบูรณ์และมีคุณภาพในระดับมืออาชีพ
+            </p>
+        </div>
+    </div>
+
+
+    <div class="About_Me">
+        <section id="about">
+
+            <h2>About_Me</h2>
+            <p>
+                ผมเป็นนักพัฒนาเว็บที่สนใจด้าน Back-End Development และการสร้างระบบด้วย Node.js และ Express
+                มีประสบการณ์พัฒนาเว็บไซต์แบบ Dynamic ที่สามารถจัดการข้อมูลและตอบสนองต่อผู้ใช้งานได้อย่างมีประสิทธิภาพ
+                รวมถึงการพัฒนา Discord Bot เพื่อจัดการคำสั่ง ระบบอัตโนมัติ และการเชื่อมต่อกับ API ต่าง ๆ
+            </p>
+            <br>
+            <p>
+                ผมมีความเข้าใจในโครงสร้างระบบฝั่งเซิร์ฟเวอร์ การจัดการฐานข้อมูล
+                และการออกแบบระบบให้มีความยืดหยุ่นและขยายต่อได้ในอนาคต
+                ปัจจุบันมุ่งพัฒนาทักษะเพื่อก้าวสู่ระดับ Full Stack Developer
+                โดยเน้นการผสานการทำงานระหว่าง Front-End และ Back-End ให้สมบูรณ์แบบ
+            </p>
+        </section>
+    </div>
+
+
+    <div class="Skills">
+        <!-- Skills -->
+        <section id="skills">
+            <h2>HTML</h2>
+            <ul>
+                <li>Semantic HTML5</li>
+                <li>Forms & input</li>
+                <li>SEO basics</li>
+                <li>clean structure</li>
+            </ul>
+
+            <h2>css</h2>
+            <ul>
+                <li>flexbox</li>
+                <li>grid</li>
+                <li>responsive design</li>
+                <li>Animations</li>
+            </ul>
+
+            <h2>js</h2>
+            <ul>
+                <li>ES6+</li>
+                <li>DOM Manipulation</li>
+                <li>Event Handling</li>
+                <li>Async Programming</li>
+            </ul>
+
+        </section>
+    </div>
+
+    <div class="Project">
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="img-project">
+                <img src="imgportfolio/unknown_2026.01.18-16.48.png">
+                <img src="imgportfolio/unknown_2026.01.18-16.48_2.png">
+                <img src="imgportfolio/unknown_2026.02.01-02.28.png">
+                <img src="imgportfolio/unknown_2026.02.01-02.28_2.png">
+                <img src="imgportfolio/unknown_2026.02.01-02.28.png">
+                <img src="imgportfolio/unknown_2026.02.01-02.28_2.png">
+            </div>
+
+        </section>
+    </div>
+
+
+    <div class="Contact">
+        <!-- Contact -->
+        <section id="contact">
+            <h2>ติดต่อ</h2>
+            <p>Email: yourmail@example.com</p>
+            <p>GitHub: github.com/yourname</p>
+        </section>
+    </div>
+
+
+    <footer>
+        <p>© 2026 My Portfolio</p>
+    </footer>
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
